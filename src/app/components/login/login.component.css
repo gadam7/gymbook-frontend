@@ -1,0 +1,131 @@
+.login-container {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: linear-gradient(135deg, #1a1a1a 0%, #2d2d2d 100%);
+  padding: 20px;
+}
+
+.login-card {
+  background: #ffffff;
+  border-radius:  20px;
+  padding:  40px;
+  box-shadow: 0 10px 40px rgba(0, 0, 0, 0.5);
+  max-width: 450px;
+  width: 100%;
+  border: 3px solid #ffd700;
+}
+
+.login-card h2 {
+  color: #1a1a1a;
+  text-align: center;
+  margin-bottom: 10px;
+  font-size: 2rem;
+  background: linear-gradient(90deg, #ffd700, #ffaa00);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color:  transparent;
+  background-clip:  text;
+}
+
+.subtitle {
+  text-align: center;
+  color:  #666;
+  margin-bottom: 30px;
+  font-size: 1rem;
+}
+
+.error-alert {
+  background: rgba(255, 69, 0, 0.1);
+  border: 2px solid #ff4500;
+  color: #ff4500;
+  padding: 12px;
+  border-radius: 8px;
+  margin-bottom:  20px;
+  text-align: center;
+  font-weight: 500;
+}
+
+.success-alert {
+  background: rgba(0, 255, 0, 0.1);
+  border: 2px solid #00cc00;
+  color: #00cc00;
+  padding: 12px;
+  border-radius: 8px;
+  margin-bottom: 20px;
+  text-align: center;
+  font-weight: 500;
+}
+
+.form-group {
+  margin-bottom: 20px;
+}
+
+.form-group label {
+  display: block;
+  color: #1a1a1a;
+  font-weight: 600;
+  margin-bottom: 8px;
+  font-size: 0.95rem;
+}
+
+.form-group input {
+  width: 100%;
+  padding: 12px;
+  border: 2px solid #ddd;
+  border-radius: 8px;
+  font-size: 1rem;
+  transition: all 0.3s ease;
+  box-sizing: border-box;
+}
+
+.form-group input:focus {
+  outline: none;
+  border-color: #ffd700;
+  box-shadow: 0 0 0 3px rgba(255, 215, 0, 0.1);
+}
+
+.btn-login {
+  width: 100%;
+  padding: 14px;
+  background: #ffd700;
+  color:  #1a1a1a;
+  border: none;
+  border-radius: 8px;
+  font-size: 1. 1rem;
+  font-weight: 700;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  margin-top: 10px;
+}
+
+.btn-login:hover:not(:disabled) {
+  background: #ffed4e;
+  transform: translateY(-2px);
+  box-shadow: 0 6px 12px rgba(255, 215, 0, 0.4);
+}
+
+.btn-login:disabled {
+  background: #ccc;
+  cursor: not-allowed;
+  opacity: 0.6;
+}
+
+.register-link {
+  text-align: center;
+  margin-top: 20px;
+  color: #666;
+  font-size: 0.95rem;
+}
+
+.register-link a {
+  color: #ffd700;
+  text-decoration: none;
+  font-weight: 600;
+}
+
+.register-link a:hover {
+  text-decoration: underline;
+}

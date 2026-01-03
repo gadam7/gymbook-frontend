@@ -1,0 +1,37 @@
+<div class="container">
+  <h1>Welcome to Gym Booking App</h1>
+  <p>Book your favorite gym classes! </p>
+
+  <div *ngIf="loading" class="loading">
+    Loading classes...
+  </div>
+
+  <div *ngIf="error" class="error">
+    {{ error }}
+  </div>
+
+  <div *ngIf="!loading && !error" class="classes-grid">
+    <div *ngFor="let gymClass of classes" class="class-card">
+      <h3>{{ gymClass.name }}</h3>
+      <p><strong>Instructor:</strong> {{ gymClass. instructor }}</p>
+      <p><strong>Duration:</strong> {{ gymClass.duration }} minutes</p>
+      <p><strong>Difficulty:</strong> {{ gymClass.difficulty }}</p>
+      <p><strong>Schedule:</strong> {{ gymClass.schedule }}</p>
+      <p><strong>Available Spots:</strong> {{ gymClass.availableSpots }} / {{ gymClass.capacity }}</p>
+      <p class="description">{{ gymClass.description }}</p>
+
+      <button
+        class="btn-book"
+        (click)="bookClass(gymClass.id)"
+        [disabled]="gymClass.availableSpots === 0 || isBooking(gymClass. id)">
+        <span *ngIf="isBooking(gymClass.id)">Booking...</span>
+        <span *ngIf="!isBooking(gymClass.id) && gymClass.availableSpots === 0">Fully Booked</span>
+        <span *ngIf="! isBooking(gymClass.id) && gymClass.availableSpots > 0">Book Now</span>
+      </button>
+    </div>
+  </div>
+
+  <div *ngIf="!loading && !error && classes.length === 0" class="no-classes">
+    No classes available yet.
+  </div>
+</div>
